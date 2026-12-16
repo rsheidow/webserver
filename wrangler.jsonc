@@ -1,0 +1,7 @@
+{
+  "name": "webserver",
+  "compatibility_date": "2026-12-08",
+  "build": { "command": "node build.js" },
+  "assets": { "directory": "./dist" },
+  "observability": { "enabled": true }
+}
